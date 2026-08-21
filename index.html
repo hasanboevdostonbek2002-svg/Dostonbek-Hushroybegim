@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Dostonbek & Hushroybegim</title>
 
 <style>
@@ -12,56 +13,150 @@
 
 body {
     margin: 0;
-    font-family: Georgia, serif;
-    background: #f8f3ec;
-    color: #4a3a2a;
-    text-align: center;
+    min-height: 100vh;
+    font-family: Georgia, "Times New Roman", serif;
+    background:
+        radial-gradient(circle at top, #fffdf8 0%, #f5eee4 45%, #e8dccd 100%);
+    color: #4b3a2b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
 }
 
 .container {
-    max-width: 700px;
-    margin: auto;
-    padding: 40px 20px;
+    width: 92%;
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 55px 30px;
+    text-align: center;
+    background: rgba(255,255,255,0.78);
+    border: 1px solid rgba(139,111,71,0.25);
+    border-radius: 28px;
+    box-shadow: 0 15px 45px rgba(80,60,40,0.15);
+    position: relative;
+    animation: appear 1.5s ease;
+}
+
+.decor {
+    font-size: 26px;
+    letter-spacing: 8px;
+    margin-bottom: 20px;
+}
+
+.invite {
+    font-size: 18px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #8b6f47;
+    margin-bottom: 20px;
 }
 
 h1 {
-    font-size: 42px;
-    margin: 20px 0 10px;
+    margin: 0;
+    font-size: 48px;
+    font-weight: normal;
+    color: #604a34;
 }
 
-.names {
-    font-size: 28px;
-    margin-bottom: 30px;
+.and {
+    font-size: 25px;
+    margin: 8px 0;
+    color: #a48661;
+    font-style: italic;
 }
 
-.date {
-    font-size: 22px;
+.subtitle {
+    margin-top: 25px;
+    font-size: 19px;
+    line-height: 1.7;
+}
+
+.line {
+    width: 100px;
+    height: 1px;
+    background: #b59a78;
+    margin: 28px auto;
+}
+
+.info {
+    font-size: 20px;
+    line-height: 1.8;
     margin: 15px 0;
 }
 
 .location {
-    font-size: 18px;
-    line-height: 1.6;
-    margin: 25px 0;
+    font-size: 17px;
+    line-height: 1.7;
+    margin-top: 20px;
 }
 
-.map {
+.map-button {
     display: inline-block;
-    padding: 14px 25px;
+    margin-top: 25px;
+    padding: 14px 28px;
     background: #8b6f47;
     color: white;
     text-decoration: none;
     border-radius: 30px;
-    margin-top: 15px;
+    font-size: 17px;
+    transition: 0.3s;
+    box-shadow: 0 6px 15px rgba(80,60,40,0.18);
 }
 
-.map:hover {
+.map-button:hover {
+    transform: translateY(-3px);
     background: #6f5737;
 }
 
 .footer {
-    margin-top: 45px;
-    font-size: 17px;
+    margin-top: 35px;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.heart {
+    font-size: 25px;
+    margin-top: 15px;
+    animation: pulse 1.8s infinite;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.18);
+    }
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 42px 20px;
+    }
+
+    h1 {
+        font-size: 38px;
+    }
+
+    .subtitle {
+        font-size: 17px;
+    }
+
+    .info {
+        font-size: 18px;
+    }
 }
 </style>
 </head>
@@ -70,30 +165,53 @@ h1 {
 
 <div class="container">
 
-<h1>💍 Тўйимизга таклиф қиламиз!</h1>
+    <div class="decor">✦ ❦ ✦</div>
 
-<div class="names">
-Dostonbek & Hushroybegim
-</div>
+    <div class="invite">
+        Тўйимизга таклиф қиламиз!
+    </div>
 
-<div class="date">
-📅 3 октябрь 2026 йил<br>
-🕕 18:00
-</div>
+    <h1>Dostonbek</h1>
 
-<div class="location">
-📍 Наманган вилояти<br>
-Уйчи тумани, Гулистон МФЙ
-</div>
+    <div class="and">&</div>
 
-<a class="map" href="https://maps.app.goo.gl/CpuBAwHqKbWkDKpA8?g_st=atm" target="_blank">
-🗺️ Локацияни кўриш
-</a>
+    <h1>Hushroybegim</h1>
 
-<div class="footer">
-Сизни ушбу қувончли кунимизда<br>
-ҳурмат ва мамнуният билан кутамиз! ❤️
-</div>
+    <div class="line"></div>
+
+    <div class="subtitle">
+        Ҳаётимизнинг энг қувончли кунида<br>
+        сиз азиз меҳмонимизни кўришдан<br>
+        мамнун бўламиз.
+    </div>
+
+    <div class="info">
+        📅 <b>3 октябрь 2026 йил</b><br>
+        🕕 <b>18:00</b>
+    </div>
+
+    <div class="line"></div>
+
+    <div class="location">
+        📍 <b>Манзил</b><br>
+        Наманган вилояти<br>
+        Уйчи тумани, Гулистон МФЙ
+    </div>
+
+    <a
+        class="map-button"
+        href="https://maps.app.goo.gl/CpuBAwHqKbWkDKpA8?g_st=atm"
+        target="_blank"
+    >
+        🗺️ Локацияни кўриш
+    </a>
+
+    <div class="footer">
+        Сизни ушбу қувончли кунимизда<br>
+        ҳурмат ва мамнуният билан кутамиз!
+    </div>
+
+    <div class="heart">❤️</div>
 
 </div>
 
